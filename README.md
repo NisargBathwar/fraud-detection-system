@@ -59,8 +59,25 @@ A Machine Learning project that predicts whether a financial transaction is **Fr
 
 Both models are trained to classify transactions into Fraud (1) or Legitimate (0).
 
+## Not Included
+
+The following parts of the assessment were not completed:
+
+- ROC-AUC and PR-AUC evaluation
+- Automated tests (pytest)
+- Exploratory data analysis: basic checks (fraud percentage, missing values, distributions) were done informally during development, but no EDA script or notebook is included in this repository
+- Model drift monitoring and retraining plan
+
+## AI Assistance Disclosure
+
+I used AI assistance (Claude) for:
+
+- generating the synthetic dataset (`generate_data.py`)
+- the Joblib model saving and loading code
+
+I did not implement automated tests (pytest) or ROC-AUC / PR-AUC evaluation. I reviewed the generated code and can explain how it works.
+
 ## Author
 
 **Nisarg Bathwar**
-
 GitHub: [NisargBathwar](https://github.com/NisargBathwar)
